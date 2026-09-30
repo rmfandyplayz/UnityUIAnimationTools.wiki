@@ -29,7 +29,7 @@ Names must match exactly. Hidden (inactive) objects are found too, which is what
 
 ## If a target is wrong
 
-If a path matches nothing, or the object is missing the component the step needs (a `Canvas Group Alpha` step on an object with no Canvas Group), the step shows a ⚠ in the Inspector straight away, with a warning explaining why. In the game it's skipped with one warning in the Console. It never falls back to animating some other object. See [Warnings and Gotchas](Warnings-and-Gotchas).
+If a path matches nothing, or the object is missing the component the step needs (a `Canvas Group Alpha` step on an object with no Canvas Group), the step shows a ⚠ in the Inspector straight away, with a warning explaining why. In the game it's skipped with one warning in the Console. It never falls back to animating some other object. See [Warnings and Common Issues](Warnings-and-Common-Issues).
 
 ## Which component each step needs
 
