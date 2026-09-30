@@ -35,5 +35,5 @@
 - [Under the Hood](Under-the-Hood)
 - [Mirroring Rules](Mirroring-Rules)
 
-**Warnings and Gotchas**
-- [Warnings and Gotchas](Warnings-and-Gotchas)
+**Warnings and Troubleshooting**
+- [Warnings and Gotchas](Warnings-and-Common-Issues)
