@@ -14,7 +14,7 @@ The tool installs through Unity's **Package Manager**, which is also how you upd
 3. **In the same panel, click Create ASMDEF.**
 4. **Install the tool:** `Window → Package Manager`, click **+** in the top left, choose **Install package from git URL…**, and paste:
    ```
-   https://github.com/rmfandyplayz/UnityUIAnimationTools.git?path=/DOTweenAnimationPlayer#v1.0.0
+   https://github.com/rmfandyplayz/UnityUIAnimationTools.git?path=/DOTweenAnimationPlayer#release
    ```
 5. That's it. Select a UI object and **Add Component → UI Animation Player**.
 
@@ -41,15 +41,20 @@ Everything you've already made keeps working. Your objects keep their UI Animati
 
 ## Updating
 
-1. Find the newest version on the repo's [tags page](https://github.com/rmfandyplayz/UnityUIAnimationTools/tags), for example `v1.1.0`.
-2. Open your project's `Packages/manifest.json` in any text editor. Find the line with `dotween-ui-animation` in it.
-3. Change the version at the very end of the line, `#v1.0.0`, to the new one, and save.
-4. Switch back to Unity. It downloads the new version by itself.
+1. `Window → Package Manager`.
+2. Under **In Project**, select **DOTween UI Animation Player**.
+3. Click **Update** at the top right.
 
-Or repeat step 4 of the install with the new version at the end of the URL. That replaces the old one.
+Unity checks GitHub and installs the newest release. The version number beside the name tells you which one you have.
 
 > [!TIP]
-> Nothing updates until you change that version. A project stays on the version it has, however many new ones come out, so an update never surprises you mid-project.
+> Nothing updates until you click Update. A project keeps the version it has, so a new release never surprises you mid-project.
+
+> [!NOTE]
+> The refresh button under the package list doesn't check for these updates. It only asks Unity's own package registry. Use **Update**.
+
+> [!WARNING]
+> **Installed it with `#v1.0.0` at the end of the URL?** The first version was installed that way, and Update keeps fetching that exact version. Open your project's `Packages/manifest.json`, change `#v1.0.0` to `#release` on the `dotween-ui-animation` line, and save. Update works from then on.
 
 > [!NOTE]
 > The tool's code shows up under **Packages** in the Project window, and it's read-only there. To change the tool, change it in [its repo](https://github.com/rmfandyplayz/UnityUIAnimationTools) and release a new version.
