@@ -77,13 +77,13 @@ Unity turns an object off before destroying it, and there's no way to tell in ad
 
 IL2CPP builds with Managed Stripping above *Minimal* can remove a property's setter if nothing but this tool uses it. Preserve it with a `link.xml`. See [Custom Property](Custom-Property).
 
-### Everything broke after copying the folder
+### Components went missing after installing or copying the tool
 
-If components went missing or Animation Sets lost their script, the `.meta` files didn't come along, or came from a different copy of the tool. Script GUIDs have to match. See [Installation](Installation).
+If objects lost their UI Animation Player or Animation Sets lost their script, check for two copies of the tool: an old folder in `Assets/` beside the package. Delete the folder. If you copied the folder by hand, its `.meta` files didn't come along, or came from a different copy of the tool. Script GUIDs have to match. See [Installation](Installation#moving-over-from-a-copied-folder).
 
-### The folder won't compile after importing DOTween
+### Seven errors in `UIAnimationStep.cs` after installing
 
-Run DOTween's setup panel. See [Installation](Installation).
+Errors like `'RectTransform' does not contain a definition for 'DOAnchorPos'` mean DOTween's **Setup DOTween…** or **Create ASMDEF** hasn't been clicked in this project. See [Installation](Installation#steps).
 
 ## If you change the code
 
@@ -91,4 +91,4 @@ Run DOTween's setup panel. See [Installation](Installation).
 
 This happened once: alphabetising the enum while its numbers were still implicit turned 16 `Scale` steps into `Graphic Alpha` steps and faded a menu to invisible. **If animations suddenly "change type" or vanish, check the enum's history before blaming the asset.** The fix is to remap the stored numbers, never to reorder the enum back.
 
-**Don't add an `.asmdef` to the folder.** It silently removes the DOTween shortcuts the tool is built on. See the **Under the hood** block on [Installation](Installation).
+**Change the code in the tool's repo, not inside a project.** A project gets a read-only copy from GitHub, and Unity puts it back whenever it reinstalls. Every new file and folder needs its `.meta` committed too: Unity ignores anything in a package that has no `.meta`, with no error.
