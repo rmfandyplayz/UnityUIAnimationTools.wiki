@@ -63,7 +63,7 @@ That's: when it starts, the object it drives, the property in brackets, the dura
 
 - `[self]` means the player's own object.
 - A long [Target Path](Targets) is shortened from the front (`…/HoverHighlight`), since the end of a path names the object. Hover a shortened header for the full text.
-- A ⚠ at the end means the step won't do anything as it stands. Open it for the reason. See [Warnings and Gotchas](Warnings-and-Gotchas).
+- A ⚠ at the end means the step won't do anything as it stands. Open it for the reason. See [Warnings and Common Issues](Warnings-and-Common-Issues).
 
 ## Adding steps quickly
 
