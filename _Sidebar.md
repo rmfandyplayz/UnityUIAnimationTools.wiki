@@ -36,4 +36,4 @@
 - [Mirroring Rules](Mirroring-Rules)
 
 **Warnings and Troubleshooting**
-- [Warnings and Gotchas](Warnings-and-Common-Issues)
+- [Warnings and Common Issues](Warnings-and-Common-Issues)
