@@ -67,7 +67,7 @@ The step headers read like a timeline when collapsed:
     WITH   [self] (Scale)               0.25s  Out Back
 ```
 
-That's: when it starts, what it drives (`[self]` = the player's own object), the property, how long, and the ease. If a header ever ends in ⚠, the step won't do anything as it stands. The warning under it says why (see [Warnings and Gotchas](Warnings-and-Gotchas)).
+That's: when it starts, what it drives (`[self]` = the player's own object), the property, how long, and the ease. If a header ever ends in ⚠, the step won't do anything as it stands. The warning under it says why (see [Warnings and Common Issues](Warnings-and-Common-Issues)).
 
 <details>
 <summary><b>The full Inspector for this example</b></summary>
