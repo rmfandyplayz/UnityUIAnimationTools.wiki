@@ -28,7 +28,7 @@ Everything below the warning is **greyed out** until it's fixed, since those fie
 
 </details>
 
-## Gotchas
+## Common Problems
 
 ### A new animation or step arrives with odd values
 
