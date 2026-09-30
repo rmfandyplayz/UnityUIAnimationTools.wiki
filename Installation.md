@@ -53,12 +53,6 @@ Unity checks GitHub and installs the newest release. The version number beside t
 > [!NOTE]
 > The refresh button under the package list doesn't check for these updates. It only asks Unity's own package registry. Use **Update**.
 
-> [!WARNING]
-> **Installed it with `#v1.0.0` at the end of the URL?** The first version was installed that way, and Update keeps fetching that exact version. Open your project's `Packages/manifest.json`, change `#v1.0.0` to `#release` on the `dotween-ui-animation` line, and save. Update works from then on.
-
-> [!NOTE]
-> The tool's code shows up under **Packages** in the Project window, and it's read-only there. To change the tool, change it in [its repo](https://github.com/rmfandyplayz/UnityUIAnimationTools) and release a new version.
-
 ## Using it from a script
 
 Everything is in one namespace, so any script that plays an animation needs this at the top:
