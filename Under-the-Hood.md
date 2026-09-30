@@ -54,6 +54,6 @@ Also: `DOTween.Kill(x)` matches tweens by their *target or id*, so `DOTween.Kill
 
 ## Serialized data
 
-- **Enum values are stored as numbers, and those numbers are the contract.** Every enum in the tool assigns its numbers explicitly. Reordering the lines is safe; changing a number repoints every step already saved with it. See [Warnings and Gotchas](Warnings-and-Gotchas#if-you-change-the-code).
+- **Enum values are stored as numbers, and those numbers are the contract.** Every enum in the tool assigns its numbers explicitly. Reordering the lines is safe; changing a number repoints every step already saved with it. See [Warnings and Gotchas](Warnings-and-Common-Issues#if-you-change-the-code).
 - **New fields must be harmless when missing.** Unity gives a field missing from old data its default, so every feature added since the first version is invisible until used, and old animations play byte-for-byte as they did. This has been checked with before/after fingerprints of every authored animation in a real project.
 - **Unity's `+` button zero-fills new list elements** instead of running C# initialisers. `OnValidate` fills in any field still at zero (`FillUnsetDefaults`), and never touches one you've set.
