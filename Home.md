@@ -29,7 +29,7 @@ Show
 | New here                              | [Installation](Installation), then [Your First Animation](Your-First-Animation) |
 | A programmer wiring this into a game  | [Code API](Code-API)                                           |
 | Looking for ideas                     | [Examples](Examples)                                           |
-| Stuck, or seeing a ⚠ in the Inspector | [Warnings and Gotchas](Warnings-and-Gotchas)                   |
+| Stuck, or seeing a ⚠ in the Inspector | [Warnings and Common Issues](Warnings-and-Common-Issues)                   |
 
 ## Reading these pages
 
