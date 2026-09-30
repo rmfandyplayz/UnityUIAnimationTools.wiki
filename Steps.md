@@ -1,4 +1,3 @@
-# Steps
 
 An animation is a list of steps. Each step changes **one thing on one object**: fades it, moves it, plays a sound, and so on. Pick a **Type** and the Inspector shows only the fields that type uses.
 

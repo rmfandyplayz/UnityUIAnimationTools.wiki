@@ -1,4 +1,3 @@
-# Installation
 
 ## What you need
 

@@ -1,4 +1,3 @@
-# From and To
 
 Most steps travel **to** a value. They can optionally start **from** one too.
 

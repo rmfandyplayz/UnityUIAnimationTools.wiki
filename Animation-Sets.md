@@ -1,4 +1,3 @@
-# Animation Sets
 
 Copy and paste makes **copies**: retune the original and the forty copies stay as they were. When that gets tedious, put the animations in an **Animation Set** instead. It's one library of animations that any number of players use, so changing it changes them all.
 

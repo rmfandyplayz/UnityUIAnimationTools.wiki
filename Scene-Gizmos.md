@@ -1,4 +1,3 @@
-# Scene Gizmos
 
 With a player selected, the Scene view draws what its animations do:
 

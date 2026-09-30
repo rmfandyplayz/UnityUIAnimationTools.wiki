@@ -1,4 +1,3 @@
-# Under the Hood
 
 How the player works inside, for programmers and the curious. Nothing here is needed to make animations. Most pages also have their own **Under the hood** block for details specific to that feature.
 

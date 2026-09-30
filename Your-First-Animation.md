@@ -1,4 +1,3 @@
-# Your First Animation
 
 We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click.
 

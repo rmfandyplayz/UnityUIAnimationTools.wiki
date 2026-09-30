@@ -1,4 +1,3 @@
-# Sound
 
 A **Play Sound** step plays a clip at its moment in the animation. Put one first in a `Press` animation and you have a button click. Put one at a 0.15 second delay in a `Show` and it lands with the pop.
 

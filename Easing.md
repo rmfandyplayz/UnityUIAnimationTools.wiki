@@ -1,4 +1,3 @@
-# Easing
 
 The **ease** decides how a step speeds up and slows down. The same move feels completely different with different eases: `Linear` is robotic, `Out Quad` settles gently, `Out Back` overshoots and snaps back.
 

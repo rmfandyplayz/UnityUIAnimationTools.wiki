@@ -1,4 +1,3 @@
-# Mirroring Rules
 
 The full detail behind [Mirroring](Mirroring). You don't need this to use it.
 

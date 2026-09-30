@@ -1,4 +1,3 @@
-# Stylised Motion
 
 Two animation settings for when smooth motion isn't the look you want.
 

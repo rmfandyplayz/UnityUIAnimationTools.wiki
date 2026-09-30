@@ -1,4 +1,3 @@
-# Interrupting and Chaining
 
 What happens when one animation starts while another is running, and how to play animations one after another.
 

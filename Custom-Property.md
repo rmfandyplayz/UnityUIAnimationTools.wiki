@@ -1,4 +1,3 @@
-# Custom Property
 
 For anything the other step types don't cover: a score counting up, dialogue typing itself out, an Image's fill, a slider, a scroll position, or a value on one of your own scripts.
 

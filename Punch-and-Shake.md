@@ -1,4 +1,3 @@
-# Punch and Shake
 
 These give something a jolt and let it settle back where it started, like a button squishing when pressed or an icon shaking on a wrong answer.
 

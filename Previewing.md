@@ -1,4 +1,3 @@
-# Previewing
 
 You can watch your animations **without entering play mode**. Under each player's animations are buttons for every animation it has, including ones from its [Animation Set](Animation-Sets):
 

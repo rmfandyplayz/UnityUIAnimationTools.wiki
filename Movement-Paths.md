@@ -1,4 +1,3 @@
-# Movement Paths
 
 By default, a step moves in a straight line to its To. A **Custom Path** makes it travel through points on the way instead: an arc for a card flying into a hand, a swoop, a zig-zag.
 

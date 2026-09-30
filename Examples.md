@@ -1,4 +1,3 @@
-# Examples
 
 Recipes to copy. Each lists only the fields that matter; leave everything else at its default. "Empty" target means the player's own object.
 

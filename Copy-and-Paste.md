@@ -1,4 +1,3 @@
-# Copy and Paste
 
 Right-click a header in the Inspector to copy and paste animations and steps, including **between different objects**.
 

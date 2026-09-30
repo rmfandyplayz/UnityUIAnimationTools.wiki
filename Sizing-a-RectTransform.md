@@ -1,4 +1,3 @@
-# Sizing a RectTransform
 
 Four step types move or resize a UI element. Pick the one that matches how you're thinking about it:
 

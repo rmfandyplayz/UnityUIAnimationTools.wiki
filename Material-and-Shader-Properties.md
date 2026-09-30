@@ -1,4 +1,3 @@
-# Material and Shader Properties
 
 `Material Float` and `Material Color` steps animate a value on an element's shader: a fullscreen transition's `_Progress`, a glow's strength, a dissolve amount, a tint.
 

@@ -1,4 +1,3 @@
-# Mirroring
 
 Made a `Show`? **Right-click its header → Duplicate as Mirrored**, and you get a `Show Mirrored` underneath that plays it backwards. Rename it to `Hide` and you're done.
 

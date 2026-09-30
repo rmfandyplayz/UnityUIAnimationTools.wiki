@@ -1,4 +1,3 @@
-# Targets
 
 Each step animates one object. Which one depends on two fields: the **target slot** (its name depends on the step type, like *Canvas Group* or *Rect Transform*) and the **Target Path** under it.
 

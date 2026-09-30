@@ -1,4 +1,3 @@
-# Code API
 
 You don't need code to use this tool: a button's **On Click** can play an animation directly (see [From UnityEvents](#from-unityevents) below). This page is for when you do want it.
 
