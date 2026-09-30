@@ -26,7 +26,7 @@ So a panel inset 12 pixels on every side reads `Left 12, Bottom 12, Right 12, To
 
 ## Don't mix whole-box and edge steps
 
-`Anchored Position` and `Size Delta` move **the whole box**. `Offset Min` and `Offset Max` move **one corner** and hold the other still. Run one of each on the same object at the same time and they undo each other every frame.
+`Anchored Position` and `Size Delta` move **the whole box**. `Offset Min` and `Offset Max` move **one corner** and hold the other still. So modify either AnchorPos/SizeDelta or OffsetMin/Max unless you want to see them undo each other every frame.
 
 For example: slide a panel 100 pixels right with `Anchored Position`, while an `Offset Min` step holds its left edge. The slide moves both edges, the `Offset Min` step drags the left edge back, and the panel ends up *stretching* to the right instead of moving.
 
