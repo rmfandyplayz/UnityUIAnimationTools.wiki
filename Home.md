@@ -2,7 +2,7 @@
 
 **Make UI animations in the Inspector, without writing code.** Built for Unity's UI (UGUI) on top of DOTween Pro.
 
-You give a UI object a list of named animations, such as `Show`, `Hide`, `Press` or `Attention`. Each one is built from simple steps like "fade in over a quarter of a second" or "grow from 80% to full size". Then you play them by name: from a button's **On Click**, when another animation finishes, or with one line of code.
+You give a UI object a list of animations which you name, such as `Show`, `Hide`, `Press` or `Attention`. Each one is built from simple steps like "fade in over a quarter of a second" or "grow from 80% to full size". Then you play them by name: from a button's **On Click**, when another animation finishes, or with one line of code.
 
 ```
 Show
