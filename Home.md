@@ -19,6 +19,7 @@ Show
 - Animate shader values, for things like fullscreen transitions
 - Animate a number, colour or text on *any* script: score counters, typewriter text, health bars
 - Preview everything in edit mode, without pressing Play
+- Pose an object in the Scene view and record it straight into a step
 - Turn a `Show` into a matching `Hide` with one right-click
 - Share one set of animations across many objects, and retune them all in one place
 

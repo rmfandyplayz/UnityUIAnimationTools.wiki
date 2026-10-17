@@ -15,6 +15,7 @@
 - [Targets](Targets)
 - [Easing](Easing)
 - [Previewing](Previewing)
+- [Recording Values](Recording-Values)
 - [Examples](Examples)
 
 **Advanced usage**

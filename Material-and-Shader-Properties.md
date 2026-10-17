@@ -13,6 +13,9 @@ If the name is blank or doesn't exist on that shader, the step shows a ⚠ namin
 
 See [Examples: Fullscreen shader transition](Examples#fullscreen-shader-transition) for a complete recipe.
 
+> [!CAUTION]
+> **While a [preview](Previewing) or a [recording](Recording-Values) runs, the element shows its own copy of the material.** To change a value by hand then, change it on the copy: it's the material at the bottom of the element's Inspector, named `(Instance)`, and a recording's crosshair button selects it for you. Changing the material asset in your project shows nothing until the preview ends, and does change the asset.
+
 ## Two things that break it
 
 > [!WARNING]
@@ -28,6 +31,7 @@ See [Examples: Fullscreen shader transition](Examples#fullscreen-shader-transiti
 - Material steps can only target a UI Material Instance, so there's no Inspector slot that could point an animation at a shared material asset by accident.
 - **The Mask problem:** UGUI takes a one-time cached copy of the material for stencil masking (`StencilMaterial.Add`) and never re-syncs it, so animated values never reach the screen. `MaterialPropertyBlock` doesn't work with UGUI at all, so there's no way around it inside a stencil mask.
 - **TextMeshPro** ignores `Graphic.material` entirely. The component uses `TMP_Text.fontMaterial`, and never destroys it, since TMP owns it.
+- In edit mode the copy is made only by a preview, which gives the element its own material back when it ends, and swaps it back in for a moment if the scene is saved mid-preview. The Inspector's material at the bottom is rebuilt both times, so it never edits the one that's no longer on screen.
 - If you write editor code around this, don't read `UIMaterialInstance.Material` from it: the first read creates the instance and assigns it to the Graphic, which changes the scene. Read the Graphic's own material instead.
 
 </details>

@@ -45,35 +45,9 @@ When it's on, every step with a From jumps to its From value **the moment the an
 
 Why it matters: picture a title that fades in from invisible after a 0.5 second delay. With this off, the title sits fully visible for half a second, then snaps to invisible and fades in. That flash is almost never what you want.
 
-## Use Current Value (the record button)
+## Recording values
 
-The **record** button at the end of every From and To row copies what the object looks like right now into that row. Drag an object where you want it, click, and the step lands there. It works for positions, sizes, scale, rotation, alpha, colours and material values.
-
-It stores whatever the row's mode needs, so the step always ends up exactly where the object was:
-
-| Mode | Stored |
-| --- | --- |
-| `Absolute` | The value as it is |
-| `Baseline` | The difference from the resting value |
-| `Current` | The difference from where the step starts |
-
-**For `Baseline` and `Current`, pose the object inside a preview**, the same way Unity's Animation window records keys:
-
-1. Press **Reset** (or **Play**) on the animation. See [Previewing](Previewing).
-2. Select the object, and drag, resize, recolour or rotate it.
-3. Select the player again and click the record button on the row.
-4. Press **Stop and Restore**. The object goes back to its resting state, and the value you recorded stays.
-
-Outside a preview, those two buttons are greyed out: wherever the object sits *is* its resting value, so the difference would always be 0. `Absolute` works any time, but outside a preview the object stays wherever you dragged it.
-
-<details>
-<summary><b>Under the hood</b></summary>
-
-- Selecting the object you're posing doesn't end the preview. It keeps running while the selection is on the player, its Animation Set, or anything it animates, and ends once the selection moves anywhere else.
-- Rotation is read as the nearest angle to zero, so a turn to `-10` isn't copied as `350` and spun the long way round.
-- On a [Custom Property](Custom-Property) step, the button only records `Absolute`: there's no resting value for an arbitrary script member to measure against in the preview.
-
-</details>
+Rather than typing a value, you can pose the object in the Scene view and **record** it: pop the animation out into its own window, click the red dot at the end of a From or To row, drag the object where it should be, and press Finish. The row keeps its mode, and stores whatever that mode needs for the step to land exactly there. See [Recording Values](Recording-Values).
 
 ## Steps without From and To
 

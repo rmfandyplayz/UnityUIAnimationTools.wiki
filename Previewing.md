@@ -1,5 +1,5 @@
 
-You can watch your animations **without entering play mode**. Under each player's animations are buttons for every animation it has, including ones from its [Animation Set](Animation-Sets):
+You can watch your animations **without entering play mode**. Under each player's animations are buttons for every animation it has, including ones from its [Animation Set](Animation-Sets). An animation's [pop-out window](Recording-Values#popping-an-animation-out) has the same buttons for that one animation:
 
 | Button | Does |
 | --- | --- |
@@ -7,7 +7,9 @@ You can watch your animations **without entering play mode**. Under each player'
 | **Reset** | Jumps to the animation's first frame without playing it. Steps with a From jump to it, the rest stay put |
 | **Stop and Restore** | Ends the preview and puts everything back exactly as it was before you pressed Play |
 
-Every button has a tooltip. In play mode, the same buttons just play the animation for real.
+Every button has a tooltip.
+
+**In play mode** the buttons call the player itself, the way your code would. An animation with no From plays from wherever things are, so once it has played, playing it again has nowhere left to go, and Reset only moves steps that have a From. **Stop and Restore** there puts everything back as it was when the player started up, so you can watch it again.
 
 ## Previews carry on from each other
 
@@ -26,7 +28,9 @@ The preview moves your real scene objects, so it's careful about it:
 - **Everything is put back** when the preview ends, including a shake stopped half way.
 - **The whole preview is one Undo step.** `Ctrl+Z` is the escape hatch if anything looks wrong.
 - **Sounds don't play, and On Complete events don't fire.** An On Complete is wired to game code, which shouldn't run outside play mode.
-- **It ends by itself** (restoring first) when you select something unrelated, enter play mode, or scripts recompile. Selecting one of the objects being animated doesn't end it, so you can pose things for the [record button](From-and-To#use-current-value-the-record-button).
+- **It ends by itself** (restoring first) when you select something unrelated, enter play mode, or scripts recompile. Selecting one of the objects being animated doesn't end it. A preview started from an animation's [pop-out window](Recording-Values#popping-an-animation-out) keeps running whatever you select. Closing the window stops and restores it.
+- **While a value is being [recorded](Recording-Values)**, the preview belongs to the recording: **Stop and Restore** says to Finish or Cancel in its window instead.
+- **Saving the scene mid-preview saves it at rest.** The preview steps aside for the save, so the file gets every value as it was before you pressed Play (and each element's own material), then carries on exactly where it was.
 - Only one player previews at a time. Previewing another one ends the current preview first.
 
 ## Two differences from play mode
@@ -44,6 +48,9 @@ The **Scene Gizmos** button under the preview controls the drawings of your anim
 <summary><b>Under the hood</b></summary>
 
 - Values are captured **per property** before the first Play, and restored the same way. It never round-trips whole components, which would also rewrite things like an Image's sprite.
+- A [material step](Material-and-Shader-Properties) gives its Graphic a material instance while it previews, and the preview gives the Graphic its own material back when it ends. Before that was added, saving the scene after a material preview kept a copy of the instance inside the scene, cut off from the material asset.
+- Saving: on `EditorSceneManager.sceneSaving` (and `PrefabStage.prefabSaving` in prefab mode) for the previewed player's scene, the preview notes where every value stands, puts everything at rest and gives each Graphic its own material, and on `sceneSaved` puts it all back. That's done through the plain property setters, so it isn't an Undo step and the scene doesn't show as changed again straight after saving. TextMeshPro keeps its material copy in a saved field of its own (`m_fontMaterial`), which is swapped out too.
+- Play mode's **Stop and Restore** writes back the resting values the player captured when it initialised, the ones `Baseline` measures from. Game code has no equivalent; it's a testing aid.
 - Resting values are re-captured before *every* Play, from the true resting state, so `Baseline` endpoints never drift however many animations you chain.
 - The preview also ends itself on entering play mode *before* Unity backs the scene up. Otherwise an unrestored preview would come back out of play mode looking like authored data.
 - Every preview sequence is tagged and killed with `DOTween.Kill(id)`, because outside play mode an ordinary `tween.Kill()` does nothing (DOTween never initialises in edit mode). See [Under the Hood](Under-the-Hood#dotween-in-edit-mode).

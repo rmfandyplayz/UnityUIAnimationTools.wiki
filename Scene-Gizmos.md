@@ -32,6 +32,8 @@ The **Scene Gizmos** button under the preview buttons opens the settings:
 
 These are your own editor preferences, never saved into a scene or asset. Gizmos only draw outside play mode. An [Animation Set](Animation-Sets) draws on its Preview On player.
 
+An animation open in a [pop-out window](Recording-Values#popping-an-animation-out) is drawn by its window instead, **whatever is selected**, with its end points still draggable. **Show** still applies: `Disabled` draws nothing, `Expanded Steps` draws the steps open in the window, and anything else draws the whole animation.
+
 ## Where drawings start
 
 A step without a From is drawn starting from where the steps before it leave the object, so the second step of a slide is drawn from where the first one ends. Drawings hold still while a [preview](Previewing) moves the real objects.
