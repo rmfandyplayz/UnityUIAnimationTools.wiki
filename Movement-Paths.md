@@ -48,10 +48,12 @@ On a position step, **Edit Path in Scene** draws the path where the object will 
 | Do | Get |
 | --- | --- |
 | Drag a numbered point | Moves it |
-| Drag `To` (green ring), or `From` (grey ring, if the step has one) | Moves that end |
+| Drag `To` (a dot), or `From` (a ring, if the step has one) | Moves that end |
 | Click a small **+** on a line | Adds a point there |
 | Ctrl+click (Cmd on Mac) a numbered point | Removes it. It turns red while Ctrl is held over it |
 | `Esc`, **Done**, or the button again | Stops editing |
+
+The handles look and behave like the [Scene Gizmos](Scene-Gizmos)' own: a white ring shows which one you're over, and the line's style shows To's [mode](Scene-Gizmos#what-the-lines-mean) (solid, dashed or dotted).
 
 Every drag can be undone. While editing, the move tool is hidden and clicking empty space does nothing, like Unity's own *Edit Collider*, so a missed handle can't move or deselect anything.
 

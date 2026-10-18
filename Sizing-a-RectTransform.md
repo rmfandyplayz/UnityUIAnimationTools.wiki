@@ -8,7 +8,7 @@ Four step types move or resize a UI element. Pick the one that matches how you'r
 | `Offset Min` | Where its **left and bottom** edges are | Pulling one side in or out |
 | `Offset Max` | Where its **right and top** edges are | Pulling one side in or out |
 
-All four take X and Y (Z is ignored) and support [Snapping](Stylised-Motion#snapping).
+All four take X and Y (Z is ignored) and support [Snapping](Stylised-Motion#snapping). All four can also be set by [dragging their outline or end in the Scene view](Scene-Gizmos#dragging-the-start-and-end).
 
 ## Plus means right and up
 
