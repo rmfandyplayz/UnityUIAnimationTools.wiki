@@ -26,19 +26,6 @@ The tool installs through Unity's **Package Manager**, which is also how you upd
 
 Next: [Your First Animation](Your-First-Animation).
 
-## Moving over from a copied folder
-
-Older versions of the tool were a folder you copied into `Assets/`. If your project has one:
-
-1. Do steps 2 and 3 above.
-2. **Delete the old `DOTweenAnimationPlayer` folder from `Assets/`** before installing. Two copies of the tool clash.
-3. Do step 4.
-
-Everything you've already made keeps working. Your objects keep their UI Animation Player components, and your Animation Sets keep their animations, because the package uses the same script IDs as the folder did.
-
-> [!WARNING]
-> If you changed the tool's code in your copied folder, those changes go when you delete it. Save them somewhere first.
-
 ## Updating
 
 1. `Window → Package Manager`.
