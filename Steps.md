@@ -90,7 +90,8 @@ Below the steps, each animation has a few settings of its own:
 | **On Complete** | Runs when the animation finishes on its own. Not when it's interrupted or stopped. |
 | **Notes** | A text box for yourself: what this animates, what plays it, why that odd delay is there. Nothing reads it. |
 
-* [PUT GIF OF ``03 Loops and Loop Type`` (scene ``02 Steps``) HERE]
+A visual example of how Loop Type works (3 loops):
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_03_loopTypes.gif?raw=true"></p>
 
 ## Player settings
 
