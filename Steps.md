@@ -2,6 +2,7 @@
 An animation is a list of steps. Each step changes **one thing on one object**: fades it, moves it, plays a sound, and so on. Pick a **Type** and the Inspector shows only the fields that type uses.
 
 ## Step types
+There are many types available to use in steps. The GIF below showcases a few examples.
 
 <p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_02_whatCanStepDo.gif?raw=true" height="350px"></p>
 
