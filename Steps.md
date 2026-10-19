@@ -3,7 +3,7 @@ An animation is a list of steps. Each step changes **one thing on one object**: 
 
 ## Step types
 
-* [PUT GIF OF ``02 What a step can do`` (scene ``02 Steps``) HERE]
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_02_whatCanStepDo.gif?raw=true" height="350px"></p>
 
 | Type | What it does |
 | --- | --- |
