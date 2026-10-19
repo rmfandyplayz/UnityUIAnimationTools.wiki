@@ -65,7 +65,7 @@ Right-click the `Show` header → **Duplicate as Mirrored**. You get a `Show Mir
 
 ## What you've built
 
-* ![02_theFinishedInspector](https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_theFinishedInspector.png?raw=true)
+![02_theFinishedInspector](https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_theFinishedInspector.png?raw=true)
 
 The step headers read like a timeline when collapsed:
 
