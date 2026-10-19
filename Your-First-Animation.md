@@ -61,7 +61,7 @@ That's the whole thing, with no code. (If you do want code, it's `anim.Play("Sho
 
 Right-click the `Show` header → **Duplicate as Mirrored**. You get a `Show Mirrored` underneath with everything reversed: it fades out and shrinks to 80%. Rename it to `Hide`. It's an ordinary animation, so tweak it however you like. See [Mirroring](Mirroring).
 
-* [PUT SCREENSHOT OF ``04 Duplicate as Mirrored`` (scene ``01 Your First Animation``) HERE]
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/04_dupeAsMirrored.gif?raw=true" height="450"></p>
 
 ## What you've built
 
