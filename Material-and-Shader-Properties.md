@@ -1,6 +1,8 @@
 
 `Material Float` and `Material Color` steps animate a value on an element's shader: a fullscreen transition's `_Progress`, a glow's strength, a dissolve amount, a tint.
 
+* [PUT GIF OF ``01 A fullscreen transition`` (scene ``14 Material and Shader Properties``) HERE]
+
 ## Setting one up
 
 1. On the Image, RawImage or TextMeshPro text, **Add Component → UI Material Instance**.
@@ -16,6 +18,8 @@ See [Examples: Fullscreen shader transition](Examples#fullscreen-shader-transiti
 > [!CAUTION]
 > **While a [preview](Previewing) or a [recording](Recording-Values) runs, the element shows its own copy of the material.** To change a value by hand then, change it on the copy: it's the material at the bottom of the element's Inspector, named `(Instance)`, and a recording's crosshair button selects it for you. Changing the material asset in your project shows nothing until the preview ends, and does change the asset.
 
+* [PUT GIF OF ``02 Glow and tint`` (scene ``14 Material and Shader Properties``) HERE]
+
 ## Two things that break it
 
 > [!WARNING]
@@ -23,6 +27,9 @@ See [Examples: Fullscreen shader transition](Examples#fullscreen-shader-transiti
 
 > [!NOTE]
 > **TextMeshPro works, but animates TMP's own material instance.** TMP ignores the usual material slot, so the component uses the text's `fontMaterial` instead.
+
+* [PUT GIF OF ``03 Under a stencil Mask`` (scene ``14 Material and Shader Properties``) HERE]
+* [PUT SCREENSHOT OF ``03 Under a stencil Mask`` (scene ``14 Material and Shader Properties``) HERE]
 
 <details>
 <summary><b>Under the hood</b></summary>

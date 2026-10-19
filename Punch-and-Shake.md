@@ -24,9 +24,13 @@ They always end exactly where they started, so they have no From, To or Ease. In
 > [!TIP]
 > **On UI, rotate around Z only.** Leave X and Y at `0` for `Punch Rotation` and `Shake Rotation`, because turning around those tips a flat element over in 3D. Likewise, leave Z at `0` for `Shake Scale`.
 
+* [PUT GIF OF ``01 Good starting values`` (scene ``09 Punch and Shake``) HERE]
+
 ## Spamming is safe
 
 If a punch or shake is cut short (played again, stopped, interrupted, or its object disabled), it's put straight back where it started. So hammering a button with a squish on it always leaves the button at its normal size.
+
+* [PUT GIF OF ``02 Spamming is safe`` (scene ``09 Punch and Shake``) HERE]
 
 <details>
 <summary><b>Under the hood</b></summary>

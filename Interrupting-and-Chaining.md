@@ -35,6 +35,9 @@ Good to know:
 > [!NOTE]
 > Animations made before these two buttons existed read `STOP`, which is exactly how they always behaved. Nothing already in your scenes changes until you click.
 
+* [PUT GIF OF ``01 COMPLETE vs STOP`` (scene ``16 Interrupting and Chaining``) HERE]
+* [PUT GIF OF ``02 Playing on top: Interrupt Others unticked`` (scene ``16 Interrupting and Chaining``) HERE]
+
 ## Chaining animations
 
 Put a `PlayAnimation` call in one animation's **On Complete** to play the next one when it finishes. No code needed. See [From UnityEvents](Code-API#from-unityevents).
@@ -42,6 +45,9 @@ Put a `PlayAnimation` call in one animation's **On Complete** to play the next o
 - **Stopping a chain stops it dead.** On Complete only runs when an animation finishes on its own, so a stopped link never starts the next one.
 - **An animation that plays itself from its On Complete restarts cleanly.** That's a loop, though, and **Loops `-1`** says it better.
 - **Interrupting a chain with `COMPLETE` `REPORT`** runs the interrupted animation's On Complete, which tries to start the next link. That link is stopped straight away, so the interrupting animation still ends up the only one running, but anything else that On Complete does has happened. Use `SILENT` if it shouldn't.
+
+* [PUT GIF OF ``03 Chaining with On Complete`` (scene ``16 Interrupting and Chaining``) HERE]
+* [PUT SCREENSHOT OF ``03 Chaining with On Complete`` (scene ``16 Interrupting and Chaining``) HERE]
 
 ## When objects are turned off or destroyed
 

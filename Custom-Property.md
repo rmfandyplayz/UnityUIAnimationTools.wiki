@@ -1,6 +1,8 @@
 
 For anything the other step types don't cover: a score counting up, dialogue typing itself out, an Image's fill, a slider, a scroll position, or a value on one of your own scripts.
 
+* [PUT GIF OF ``01 Score, typewriter, health, slider`` (scene ``13 Custom Property``) HERE]
+
 ```
 ▼ AFTER   Score (TextMeshProUGUI.text as number)   1s   Out Quad
     Start              [AFTER PREVIOUS]
@@ -26,6 +28,8 @@ For anything the other step types don't cover: a score counting up, dialogue typ
 Everything else works as on any step: From/To, the modes, Duration, Delay, Ease, custom curves, [Play At Custom FPS](Stylised-Motion), [mirroring](Mirroring) and copy/paste.
 
 **What's listed:** anything public on a component that's a whole number (`int`), a decimal number (`float`), a `Vector2`, `Vector3`, `Color` or text (`string`), as long as it can be both read and changed. Your own scripts work too: a `public float Health { get; set; }` shows up under its component.
+
+* [PUT SCREENSHOT OF ``02 The Property dropdown`` (scene ``13 Custom Property``) HERE]
 
 ## Text
 

@@ -26,6 +26,8 @@ It's a **look**, not a performance setting: nothing gets cheaper, and **Duration
 - **Set Active and Play Sound still happen at their exact time**, not on the nearest frame.
 - It's per animation, so a `Show` can be stepped while the same object's `Hover` stays smooth.
 
+* [PUT GIF OF ``01 Play At Custom FPS`` (scene ``15 Stylised Motion``) HERE]
+
 <details>
 <summary><b>Under the hood</b></summary>
 
@@ -55,6 +57,8 @@ Snapping    [ DISABLED ]  →  [ ALL STEPS ]  →  [ PER STEP ]
 Scale and rotation never snap.
 
 A step whose own box is ticked **always** snaps, whatever the button says, and its box stays visible so you can see that.
+
+* [PUT GIF OF ``02 Snapping`` (scene ``15 Stylised Motion``) HERE]
 
 <details>
 <summary><b>Under the hood</b></summary>

@@ -1,6 +1,8 @@
 
 The full detail behind [Mirroring](Mirroring). You don't need this to use it.
 
+* [PUT SCREENSHOT OF ``01 Show, then its mirror`` (scene ``17 Mirroring``) HERE]
+
 ## Everything it changes
 
 | Forwards | Mirrored |

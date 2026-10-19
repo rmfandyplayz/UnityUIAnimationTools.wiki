@@ -10,6 +10,8 @@ The button at the start of a step's first value row switches between two setups:
 
 Use `TO` for things like hover effects that should carry on smoothly from wherever they are. Use `FROM` when the animation should always look the same, like a panel always fading in from invisible.
 
+* [PUT GIF OF ``01 TO vs FROM`` (scene ``03 From and To``) HERE]
+
 ## The three modes
 
 Each value has a mode dropdown beside it, which says what the number you typed *means*:
@@ -26,6 +28,8 @@ The **resting value** is how the object was set up in the scene, captured when t
 > **Use `To: Baseline 0` for anything that should land back on its normal state.** It lands in exactly the same place every time, however many times you Show and Hide, and if you later rearrange the scene, the animation follows automatically. Hard-coded `Absolute` positions don't.
 
 Hover a mode dropdown for a reminder of what its options mean.
+
+* [PUT GIF OF ``02 Absolute, Baseline, Current`` (scene ``03 From and To``) HERE]
 
 <details>
 <summary><b>Under the hood</b></summary>
@@ -44,6 +48,8 @@ This setting is on each animation, on by default. **Leave it on** unless you kno
 When it's on, every step with a From jumps to its From value **the moment the animation starts**, even steps that have a delay. When it's off, a delayed step keeps its current value until its turn comes.
 
 Why it matters: picture a title that fades in from invisible after a 0.5 second delay. With this off, the title sits fully visible for half a second, then snaps to invisible and fades in. That flash is almost never what you want.
+
+* [PUT GIF OF ``03 Apply From Values Immediately`` (scene ``03 From and To``) HERE]
 
 ## Recording values
 

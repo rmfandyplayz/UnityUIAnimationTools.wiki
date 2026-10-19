@@ -3,6 +3,8 @@ An animation is a list of steps. Each step changes **one thing on one object**: 
 
 ## Step types
 
+* [PUT GIF OF ``02 What a step can do`` (scene ``02 Steps``) HERE]
+
 | Type | What it does |
 | --- | --- |
 | **Moving and sizing** | |
@@ -51,6 +53,9 @@ WITH   Fade in the button     0.3s  delay 0.1   ← a moment after the title
 
 A step marked `WITH PREVIOUS` joins the group above it. Stagger items in a group with small delays (`0`, `0.05`, `0.1`…) for a cascade.
 
+* [PUT GIF OF ``01 Reading the list like a timeline`` (scene ``02 Steps``) HERE]
+* [PUT SCREENSHOT OF ``01 Reading the list like a timeline`` (scene ``02 Steps``) HERE]
+
 ## Reading a step header
 
 Collapsed, each step reads like a line of a timeline:
@@ -83,6 +88,8 @@ Below the steps, each animation has a few settings of its own:
 | **Interrupt Others** | Whether playing this stops the player's other animations, and how. See [Interrupting and Chaining](Interrupting-and-Chaining). |
 | **On Complete** | Runs when the animation finishes on its own. Not when it's interrupted or stopped. |
 | **Notes** | A text box for yourself: what this animates, what plays it, why that odd delay is there. Nothing reads it. |
+
+* [PUT GIF OF ``03 Loops and Loop Type`` (scene ``02 Steps``) HERE]
 
 ## Player settings
 

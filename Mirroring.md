@@ -1,6 +1,8 @@
 
 Made a `Show`? **Right-click its header → Duplicate as Mirrored**, and you get a `Show Mirrored` underneath that plays it backwards. Rename it to `Hide` and you're done.
 
+* [PUT GIF OF ``01 Show, then its mirror`` (scene ``17 Mirroring``) HERE]
+
 The mirrored copy is an ordinary animation: every value is visible in the Inspector and yours to tweak. It's not linked to the original, so changing one doesn't change the other.
 
 ## The commands
@@ -35,6 +37,8 @@ The mirrored copy is an ordinary animation: every value is visible in the Inspec
 That guess is right when the original started from rest, which is the usual case. If a mirrored step does nothing, this is why: type the To you actually want.
 
 For every rule, including paths and delays, see [Mirroring Rules](Mirroring-Rules).
+
+* [PUT SCREENSHOT OF ``02 When it has to guess`` (scene ``17 Mirroring``) HERE]
 
 <details>
 <summary><b>Under the hood</b></summary>

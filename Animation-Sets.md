@@ -1,6 +1,8 @@
 
 Copy and paste makes **copies**: retune the original and the forty copies stay as they were. When that gets tedious, put the animations in an **Animation Set** instead. It's one library of animations that any number of players use, so changing it changes them all.
 
+* [PUT GIF OF ``01 One set, many buttons`` (scene ``19 Animation Sets``) HERE]
+
 This is optional. For anything only one object does, authoring straight onto the player is simpler.
 
 ## Making one
@@ -35,6 +37,8 @@ This is shown everywhere it matters, so you don't spend ten minutes tuning a cur
 - a note above the preview buttons
 - a warning in the set's own Inspector, when its Preview On player overrides one
 
+* [PUT SCREENSHOT OF ``02 A player's own animation wins`` (scene ``19 Animation Sets``) HERE]
+
 ## Shared Animations in the player's Inspector
 
 Under a player's own animations, **Shared Animations** lists everything its set adds, always up to date. Open one and it reads just like the player's own, but greyed out, since changes belong in the set. Two things there belong to this player:
@@ -47,6 +51,8 @@ Under a player's own animations, **Shared Animations** lists everything its set 
 **Override.** The button at the end of a shared animation's header copies it into this player's own animations, ready to edit. From then on this player plays its own copy, and its On Complete for it moves onto the copy. Other players aren't affected. Right-click offers the same, as **Override Animation**.
 
 Steps here are checked against **this** player, so a shared step that won't work on this particular object shows its ⚠ here. The [Scene gizmos](Scene-Gizmos) follow what's open here too.
+
+* [PUT SCREENSHOT OF ``01 One set, many buttons`` (scene ``19 Animation Sets``) HERE]
 
 ## Turning a player's animations into a set
 

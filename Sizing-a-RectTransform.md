@@ -1,6 +1,8 @@
 
 Four step types move or resize a UI element. Pick the one that matches how you're thinking about it:
 
+* [PUT GIF OF ``01 Four ways to change a rect`` (scene ``10 Sizing a RectTransform``) HERE]
+
 | Type | Think of it as | Reach for it when |
 | --- | --- | --- |
 | `Anchored Position` | Where it sits. Size stays the same. | Sliding something in or out |
@@ -31,6 +33,8 @@ So a panel inset 12 pixels on every side reads `Left 12, Bottom 12, Right 12, To
 For example: slide a panel 100 pixels right with `Anchored Position`, while an `Offset Min` step holds its left edge. The slide moves both edges, the `Offset Min` step drags the left edge back, and the panel ends up *stretching* to the right instead of moving.
 
 Two from the **same** group are fine together: sliding while growing, or moving both corners.
+
+* [PUT GIF OF ``02 Whole-box and edge steps fight`` (scene ``10 Sizing a RectTransform``) HERE]
 
 ## Size Delta on a stretched element
 

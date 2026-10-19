@@ -7,6 +7,8 @@ Recipes to copy. Each lists only the fields that matter; leave everything else a
 
 ## Fade and pop in
 
+* [PUT GIF OF ``01 Fade and pop in`` (scene ``08 Examples``) HERE]
+
 The panel from [Your First Animation](Your-First-Animation). Needs a **Canvas Group** on the panel.
 
 | # | Start | Type | From | To | Duration | Ease |
@@ -20,6 +22,8 @@ Right-click → **Duplicate as Mirrored** for the matching Hide.
 
 ## Slide in from off-screen
 
+* [PUT GIF OF ``02 Slide in from off-screen`` (scene ``08 Examples``) HERE]
+
 Lay the panel out where it should end up.
 
 | # | Start | Type | From | To | Duration | Ease |
@@ -31,6 +35,8 @@ Both values are `Baseline`, so this means "start 600 below where it normally sit
 ---
 
 ## Hover grow
+
+* [PUT GIF OF ``03 Hover grow`` (scene ``08 Examples``) HERE]
 
 Two animations. Neither has a From, so each carries on from wherever the other left off, however fast the mouse moves. On both, set **Interrupt Others** to `STOP`: with the default `COMPLETE`, leaving half way through a Hover would first jump it to full size, then shrink from there.
 
@@ -52,6 +58,8 @@ Play them from **Pointer Enter** and **Pointer Exit**, with an Event Trigger com
 
 ## Button press with a click
 
+* [PUT GIF OF ``04 Button press with a click`` (scene ``08 Examples``) HERE]
+
 **Press**, played from the button's **On Click**:
 
 | # | Start | Type | Settings |
@@ -64,6 +72,8 @@ If the button also has hover animations that scale it, set the punch's Target Pa
 ---
 
 ## Cascading menu buttons
+
+* [PUT GIF OF ``05 Cascading menu buttons`` (scene ``08 Examples``) HERE]
 
 One player on the menu, driving each button by [Target Path](Targets):
 
@@ -82,6 +92,8 @@ All three start together, and the small delays make them arrive one after anothe
 
 ## Attention pulse
 
+* [PUT GIF OF ``06 Attention pulse`` (scene ``08 Examples``) HERE]
+
 A gentle, endless throb on something the player should notice.
 
 | # | Type | From | To | Duration | Ease |
@@ -93,6 +105,8 @@ On the animation: **Loops** `-1`, **Loop Type** `Yoyo`, and **untick Interrupt O
 ---
 
 ## Fullscreen shader transition
+
+* [PUT GIF OF ``07 Fullscreen shader transition`` (scene ``08 Examples``) HERE]
 
 A fullscreen Image with your transition material, plus **Add Component → UI Material Instance**. The shader needs a float property, here called `_Progress`.
 
@@ -112,6 +126,8 @@ See [Material and Shader Properties](Material-and-Shader-Properties).
 
 ## Score counter
 
+* [PUT GIF OF ``08 Score counter`` (scene ``08 Examples``) HERE]
+
 A TextMeshPro text showing only the number (put any label like "Score:" in a separate text).
 
 | # | Type | Property | From | To | Format | Duration | Ease |
@@ -130,6 +146,8 @@ anim.Play("CountUp");
 ---
 
 ## Typewriter dialogue
+
+* [PUT GIF OF ``09 Typewriter dialogue`` (scene ``08 Examples``) HERE]
 
 | # | Type | Property | From | To | Duration | Ease |
 | --- | --- | --- | --- | --- | --- | --- |

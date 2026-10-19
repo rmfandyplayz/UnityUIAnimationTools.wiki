@@ -19,6 +19,8 @@ Everything below the warning is **greyed out** until it's fixed, since those fie
 
 **In an [Animation Set](Animation-Sets)**, most checks need a real object, so set **Preview On** first. Under a player's **Shared Animations**, the set's steps are checked against that player.
 
+* [PUT SCREENSHOT OF ``01 An Inspector warning`` (scene ``21 Warnings and Common Issues``) HERE]
+
 <details>
 <summary><b>Under the hood</b></summary>
 
@@ -52,6 +54,8 @@ Two steps changing the same thing on the same object at the same time overwrite 
 ### Animating inside a Layout Group
 
 A Layout Group positions and sizes its children itself, and will fight position and size steps on them. Animate a child *inside* each item instead, or use scale, rotation and fades, which layout groups leave alone.
+
+* [PUT GIF OF ``02 Animating inside a Layout Group`` (scene ``21 Warnings and Common Issues``) HERE]
 
 ### A shader animation does nothing
 

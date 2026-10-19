@@ -29,6 +29,8 @@ Want to start from one of the animation's own frames, say the end of `Show`? Pre
 > [!TIP]
 > Recording works for every From and To row: positions, sizes, scale, rotation, alpha, colours, [material values](Material-and-Shader-Properties) and [Custom Properties](Custom-Property).
 
+* [PUT GIF OF ``01 Recording a pose`` (scene ``07 Recording Values``) HERE]
+
 ## What gets stored
 
 Recording never changes a row's [mode](From-and-To#the-three-modes). It stores whatever that mode needs for the step to land exactly where you posed the object:
@@ -49,6 +51,8 @@ Recording never changes a row's [mode](From-and-To#the-three-modes). It stores w
 > **Recording a [material value](Material-and-Shader-Properties)?** While recording, the object shows its own copy of the material, and that copy is what gets recorded. Change the value on the copy: the crosshair selects it, and it's also the material at the bottom of the object's Inspector, named `(Instance)`. Changing the material asset in your project records nothing (and does change the asset), and the Recording box warns you if you do.
 
 ## Several values at once
+
+* [PUT SCREENSHOT OF ``02 Several values at once`` (scene ``07 Recording Values``) HERE]
 
 While the Recording box is open, click record on more rows to add them. Pose everything (move the card, scale it and fade it, say) and press Finish once: every row is written together.
 

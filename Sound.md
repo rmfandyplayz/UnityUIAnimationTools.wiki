@@ -1,6 +1,9 @@
 
 A **Play Sound** step plays a clip at its moment in the animation. Put one first in a `Press` animation and you have a button click. Put one at a 0.15 second delay in a `Show` and it lands with the pop.
 
+* [PUT SCREENSHOT OF ``01 A button with a click`` (scene ``12 Sound``) HERE]
+* [PUT SCREENSHOT OF ``02 Landing with the pop`` (scene ``12 Sound``) HERE]
+
 ```
 ▼ AFTER  ui_click (Play Sound)
     Start              [AFTER PREVIOUS]
@@ -22,6 +25,8 @@ In order:
 3. Otherwise, a **shared** 2D Audio Source the tool makes for you.
 
 The third one is the point: you can add a click to forty buttons without adding forty Audio Sources. It shows up in the Hierarchy as **UI Animation Audio** under *DontDestroyOnLoad* while the game runs. It's 2D, so it sounds the same wherever the camera is, and it keeps playing while the game is paused.
+
+* [PUT SCREENSHOT OF ``01 A button with a click`` (scene ``12 Sound``) HERE]
 
 ## Pitch Variation
 

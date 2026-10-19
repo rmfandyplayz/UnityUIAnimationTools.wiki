@@ -1,5 +1,7 @@
 With a player selected, the Scene view draws what its animations do:
 
+* [PUT SCREENSHOT OF ``01 Movement and resizing`` (scene ``20 Scene Gizmos``) HERE]
+
 - **Movement** (`Anchored Position` and `Local Position`, paths included): a line from start to end, with arrows showing the direction. A ring marks the start and a dot the end.
 - **Resizing** (`Size Delta`, `Offset Min`, `Offset Max` and `Scale`): the element's outline at several moments during the step, fading in from first to last.
 
@@ -18,6 +20,8 @@ The style of a line tells you the [mode](From-and-To#the-three-modes) of the end
 On a movement step, the line follows To's mode. On a resizing step, the last outline follows To's mode and the first outline follows From's (when the step has a From). The outlines in between stay solid.
 
 A `Baseline` end also shows a faint dashed **ghost** of the resting value it's measured from. On a resizing step it's the outline at rest. On a movement step it's a faint cross at the resting position, with a faint dashed line to the end. The ghost is left out where it would sit right on top of the line, as it does for a step that starts at rest.
+
+* [PUT SCREENSHOT OF ``02 What the lines mean`` (scene ``20 Scene Gizmos``) HERE]
 
 ## Dragging the start and end
 
@@ -41,6 +45,8 @@ Hover over a handle and its name comes up, for example "Show, step 2: To". It's 
 > [!TIP]
 > When two handles sit on top of each other, like an Open's end on a Close's start, the one whose name shows is the one you'll drag. Click a step in the Inspector to [select it](#the-selected-step) and it's drawn on top.
 
+* [PUT SCREENSHOT OF ``03 Dragging the start and end`` (scene ``20 Scene Gizmos``) HERE]
+
 ## The selected step
 
 The step you last clicked in the Inspector (or a [pop-out window](Recording-Values#popping-an-animation-out)) is the **selected step**. A blue bar down its left edge in the Inspector marks it. Click anywhere on a step to select it: its header, any of its fields, or the margin with its drag handle.
@@ -52,6 +58,8 @@ In the Scene view, the selected step:
 - is drawn even when it goes nowhere, so a Close that ends at rest can still have its To dragged out
 
 To see the selected step and nothing else, set **Show** to `Selected Step`. That's the easiest way to work on a resizing step when several outlines overlap.
+
+* [PUT SCREENSHOT OF ``04 The selected step`` (scene ``20 Scene Gizmos``) HERE]
 
 ## Settings
 

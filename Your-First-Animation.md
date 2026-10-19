@@ -1,6 +1,8 @@
 
 We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click.
 
+* [PUT GIF OF ``01 Show and Hide`` (scene ``01 Your First Animation``) HERE]
+
 ## 1. Lay the panel out as it should look when shown
 
 Put the panel exactly where it should end up, at its normal size and fully visible. The tool calls this the **resting state**, and animations can land on it without you typing any numbers (that's what `Baseline` is for, below).
@@ -53,11 +55,17 @@ On any **Button**, add an entry to **On Click**, drag in the panel, and pick **U
 
 That's the whole thing, with no code. (If you do want code, it's `anim.Play("Show");`. See [Code API](Code-API).)
 
+* [PUT SCREENSHOT OF ``03 Play it from a button`` (scene ``01 Your First Animation``) HERE]
+
 ## 8. Make the Hide
 
 Right-click the `Show` header → **Duplicate as Mirrored**. You get a `Show Mirrored` underneath with everything reversed: it fades out and shrinks to 80%. Rename it to `Hide`. It's an ordinary animation, so tweak it however you like. See [Mirroring](Mirroring).
 
+* [PUT SCREENSHOT OF ``04 Duplicate as Mirrored`` (scene ``01 Your First Animation``) HERE]
+
 ## What you've built
+
+* [PUT SCREENSHOT OF ``02 The finished Inspector`` (scene ``01 Your First Animation``) HERE]
 
 The step headers read like a timeline when collapsed:
 

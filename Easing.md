@@ -1,6 +1,8 @@
 
 The **ease** decides how a step speeds up and slows down. The same move feels completely different with different eases: `Linear` is robotic, `Out Quad` settles gently, `Out Back` overshoots and snaps back.
 
+* [PUT GIF OF ``01 Ease presets`` (scene ``05 Easing``) HERE]
+
 ## Presets
 
 Pick one from the **Ease** dropdown. It lists `Linear` and `Flash` first, then three groups:
@@ -27,6 +29,9 @@ The first entry in the Ease dropdown is **Custom Curve**. Pick it and a **Curve*
 Unity's curve editor has a **preset bar along the bottom**. Click a shape to use it, or use the arrow at the right of the bar to save your own for reuse.
 
 Switching back to a preset keeps your curve, and switching back to Custom Curve keeps your preset, so you can compare the two.
+
+* [PUT GIF OF ``02 A custom curve`` (scene ``05 Easing``) HERE]
+* [PUT SCREENSHOT OF ``02 A custom curve`` (scene ``05 Easing``) HERE]
 
 ## Steps without an ease
 

@@ -1,6 +1,8 @@
 
 Right-click a header in the Inspector to copy and paste animations and steps, including **between different objects**.
 
+* [PUT SCREENSHOT OF ``01 The right-click menus`` (scene ``18 Copy and Paste``) HERE]
+
 | Right-click on | You get |
 | --- | --- |
 | An **animation** header | Copy Animation · Paste Animation (overwrite) · Paste Animation Above · Paste Animation Below · Mirror Animation · Duplicate as Mirrored |

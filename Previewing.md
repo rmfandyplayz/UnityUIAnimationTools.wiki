@@ -1,6 +1,8 @@
 
 You can watch your animations **without entering play mode**. Under each player's animations are buttons for every animation it has, including ones from its [Animation Set](Animation-Sets). An animation's [pop-out window](Recording-Values#popping-an-animation-out) has the same buttons for that one animation:
 
+* [PUT GIF OF ``01 Play, Reset, Stop and Restore`` (scene ``06 Previewing``) HERE]
+
 | Button | Does |
 | --- | --- |
 | **Play** | Plays the animation on the real objects in your scene |
@@ -20,6 +22,8 @@ Play `Open`, then `Close`, and the Close starts from where the Open finished. Th
 - **Stop and Restore** goes all the way back to the resting state.
 
 Edits you make in the Inspector between two Plays are picked up by the second one.
+
+* [PUT GIF OF ``02 Previews carry on from each other`` (scene ``06 Previewing``) HERE]
 
 ## It's safe
 

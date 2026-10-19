@@ -1,6 +1,8 @@
 
 Each step animates one object. Which one depends on two fields: the **target slot** (its name depends on the step type, like *Canvas Group* or *Rect Transform*) and the **Target Path** under it.
 
+* [PUT GIF OF ``02 The same animation on three buttons`` (scene ``04 Targets``) HERE]
+
 | You fill in | The step animates |
 | --- | --- |
 | Nothing | **The object the player is on.** This is the usual case. |
@@ -26,6 +28,9 @@ Names must match exactly. Hidden (inactive) objects are found too, which is what
 
 > [!TIP]
 > A common layout is to put the player on a child object called `Animations`, and point its steps at the button above it with `..`. That keeps the button's own components uncluttered, and still shares cleanly.
+
+* [PUT GIF OF ``01 One player, the button above it`` (scene ``04 Targets``) HERE]
+* [PUT SCREENSHOT OF ``01 One player, the button above it`` (scene ``04 Targets``) HERE]
 
 ## If a target is wrong
 
