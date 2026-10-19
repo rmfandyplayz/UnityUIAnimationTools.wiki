@@ -51,11 +51,11 @@ AFTER  Slide in the title     0.3s     ← once both are done
 WITH   Fade in the title      0.3s     ← same time as the slide
 WITH   Fade in the button     0.3s  delay 0.1   ← a moment after the title
 ```
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_01_readListTimelinePic.png?raw=true"></p>
 
-A step marked `WITH PREVIOUS` joins the group above it. Stagger items in a group with small delays (`0`, `0.05`, `0.1`…) for a cascade.
+A step marked `WITH PREVIOUS` joins the group above it. Stagger items in a group with small delays (`0`, `0.05`, `0.1`…) for a cascade. The resulting animation could look something like this:
 
-* [PUT GIF OF ``01 Reading the list like a timeline`` (scene ``02 Steps``) HERE]
-* [PUT SCREENSHOT OF ``01 Reading the list like a timeline`` (scene ``02 Steps``) HERE]
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_01_readListTimeline.gif?raw=true"></p>
 
 ## Reading a step header
 
