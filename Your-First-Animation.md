@@ -1,7 +1,7 @@
 
-We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click.
+We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click. The wiki assumes sufficient experience with Unity UGUI.
 
-![01_showAndHide](https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_showAndHide.gif?raw=true)
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_showAndHide.gif?raw=true" height="275"></p>
 
 ## 1. Lay the panel out as it should look when shown
 
@@ -65,7 +65,7 @@ Right-click the `Show` header → **Duplicate as Mirrored**. You get a `Show Mir
 
 ## What you've built
 
-<img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_theFinishedInspector.png?raw=true" style="width:auto; height:40%;">
+<img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_theFinishedInspector.png?raw=true" height="450">
 
 
 The step headers read like a timeline when collapsed:
