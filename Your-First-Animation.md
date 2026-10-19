@@ -2,7 +2,7 @@
 We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click.
 
 * [PUT GIF OF ``01 Show and Hide`` (scene ``01 Your First Animation``) HERE]
-![01_showAndHide](https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_showAndHide.gif?raw=true)
+![01_showAndHide](wikiImgs/01_showAndHide.gif?raw=true)
 
 ## 1. Lay the panel out as it should look when shown
 
