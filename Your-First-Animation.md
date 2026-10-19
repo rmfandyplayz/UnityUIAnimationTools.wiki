@@ -1,7 +1,7 @@
 
 We'll make a panel that fades in while popping up to full size, play it from a button, then make the matching Hide in one click. The wiki assumes sufficient experience with Unity UGUI.
 
-<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_showAndHide.gif?raw=true" height="275"></p>
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_01_showAndHide.gif?raw=true" height="275"></p>
 
 ## 1. Lay the panel out as it should look when shown
 
@@ -55,17 +55,17 @@ On any **Button**, add an entry to **On Click**, drag in the panel, and pick **U
 
 That's the whole thing, with no code. (If you do want code, it's `anim.Play("Show");`. See [Code API](Code-API).)
 
-<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/03_playFromButton.png?raw=true" height="420"></p>
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_03_playFromButton.png?raw=true" height="420"></p>
 
 ## 8. Make the Hide
 
 Right-click the `Show` header → **Duplicate as Mirrored**. You get a `Show Mirrored` underneath with everything reversed: it fades out and shrinks to 80%. Rename it to `Hide`. It's an ordinary animation, so tweak it however you like. See [Mirroring](Mirroring).
 
-<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/04_dupeAsMirrored.gif?raw=true" height="450"></p>
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_04_dupeAsMirrored.gif?raw=true" height="450"></p>
 
 ## What you've built
 
-<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/02_theFinishedInspector.png?raw=true" height="450"></p>
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/01_02_theFinishedInspector.png?raw=true" height="450"></p>
 
 
 The step headers read like a timeline when collapsed:
