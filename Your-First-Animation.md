@@ -55,7 +55,7 @@ On any **Button**, add an entry to **On Click**, drag in the panel, and pick **U
 
 That's the whole thing, with no code. (If you do want code, it's `anim.Play("Show");`. See [Code API](Code-API).)
 
-* [PUT SCREENSHOT OF ``03 Play it from a button`` (scene ``01 Your First Animation``) HERE]
+<p align="center"><img src="https://github.com/rmfandyplayz/UnityUIAnimationTools/blob/main/wikiImgs/03_playFromButton.png?raw=true" height="420"></p>
 
 ## 8. Make the Hide
 
